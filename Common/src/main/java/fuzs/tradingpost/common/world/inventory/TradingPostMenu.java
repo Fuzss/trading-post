@@ -28,7 +28,6 @@ public class TradingPostMenu extends MerchantMenu {
     private final MerchantCollection traders;
 
     private int ticks;
-    private boolean offersLocked;
 
     public TradingPostMenu(int containerId, Inventory inventory) {
         this(containerId, inventory, new MerchantCollection(), ContainerLevelAccess.NULL);
@@ -39,14 +38,19 @@ public class TradingPostMenu extends MerchantMenu {
         this.access = containerLevelAccess;
         this.trader = this.traders = merchantCollection;
         this.tradeContainer = new TradingPostContainer(this.traders);
-        this.replaceSlot(0, new Slot(this.tradeContainer, 0, 136, 37));
-        this.replaceSlot(1, new Slot(this.tradeContainer, 1, 162, 37));
+        this.replaceSlot(0, new Slot(this.tradeContainer, 0, 136, 37, Slot.Section.INPUT));
+        this.replaceSlot(1, new Slot(this.tradeContainer, 1, 162, 37, Slot.Section.INPUT));
         this.replaceSlot(2, new MerchantResultSlot(inventory.player, this.traders, this.tradeContainer, 2, 220, 37));
     }
 
     private void replaceSlot(int index, Slot slot) {
         slot.index = index;
         this.slots.set(index, slot);
+    }
+
+    @Override
+    public boolean canTakeItemForPickAll(ItemStack carried, Slot target) {
+        return target != this.slots.get(RESULT_SLOT);
     }
 
     @Override
@@ -116,17 +120,8 @@ public class TradingPostMenu extends MerchantMenu {
         }
     }
 
-    @Override
-    public MerchantOffers getOffers() {
-        return this.offersLocked ? new MerchantOffers() : super.getOffers();
-    }
-
     public MerchantCollection getTraders() {
         return this.traders;
-    }
-
-    public void setOffersLocked(boolean offersLocked) {
-        this.offersLocked = offersLocked;
     }
 
     public void addMerchant(Player player, int merchantId, Component merchantTitle, MerchantOffers offers, int villagerLevel, int villagerXp, boolean showProgress, boolean canRestock) {

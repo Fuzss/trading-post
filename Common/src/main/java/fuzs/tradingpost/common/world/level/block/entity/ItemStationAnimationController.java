@@ -67,7 +67,7 @@ public class ItemStationAnimationController {
         }
 
         this.rot += f2 * 0.4F;
-        this.open = Mth.clamp(this.open, 0.0F, 1.0F);
+        this.open = Math.clamp(this.open, 0.0F, 1.0F);
     }
 
     public void extractRenderState(RenderState renderState, float partialTick) {

@@ -1,8 +1,7 @@
 package fuzs.tradingpost.common.client;
 
 import fuzs.puzzleslib.common.api.client.core.v1.ClientModConstructor;
-import fuzs.puzzleslib.common.api.client.core.v1.context.BlockEntityRenderersContext;
-import fuzs.puzzleslib.common.api.client.core.v1.context.MenuScreensContext;
+import fuzs.puzzleslib.common.api.client.core.v1.context.BuiltInClientContentContext;
 import fuzs.puzzleslib.common.api.client.util.v1.SearchRegistryHelper;
 import fuzs.tradingpost.common.TradingPost;
 import fuzs.tradingpost.common.client.gui.screens.inventory.TradingPostScreen;
@@ -39,13 +38,8 @@ public class TradingPostClient implements ClientModConstructor {
     }
 
     @Override
-    public void onRegisterMenuScreens(MenuScreensContext context) {
-        context.registerMenuScreen(ModRegistry.TRADING_POST_MENU_TYPE.value(), TradingPostScreen::new);
-    }
-
-    @Override
-    public void onRegisterBlockEntityRenderers(BlockEntityRenderersContext context) {
-        context.registerBlockEntityRenderer(ModRegistry.TRADING_POST_BLOCK_ENTITY_TYPE.value(),
-                TradingPostRenderer::new);
+    public void onRegisterBuiltInClientContent(BuiltInClientContentContext context) {
+        context.registerMenuScreen(ModRegistry.TRADING_POST_MENU_TYPE, TradingPostScreen::new);
+        context.registerBlockEntityRenderer(ModRegistry.TRADING_POST_BLOCK_ENTITY_TYPE, TradingPostRenderer::new);
     }
 }

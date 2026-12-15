@@ -4,6 +4,7 @@ import fuzs.puzzleslib.common.api.block.v1.entity.TickingEntityBlock;
 import fuzs.tradingpost.common.TradingPost;
 import fuzs.tradingpost.common.config.ServerConfig;
 import fuzs.tradingpost.common.init.ModRegistry;
+import fuzs.tradingpost.common.init.ModTags;
 import fuzs.tradingpost.common.world.inventory.TradingPostMenu;
 import fuzs.tradingpost.common.world.item.trading.MerchantCollection;
 import fuzs.tradingpost.common.world.level.block.entity.TradingPostBlockEntity;
@@ -102,7 +103,7 @@ public class TradingPostBlock extends BaseEntityBlock implements SimpleWaterlogg
 
     @Override
     public FluidState getFluidState(BlockState blockState) {
-        return blockState.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(blockState);
+        return blockState.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(blockState);
     }
 
     @Override
@@ -157,7 +158,7 @@ public class TradingPostBlock extends BaseEntityBlock implements SimpleWaterlogg
     }
 
     public static boolean isAllowedToTrade(Entity entity) {
-        if (entity.is(ModRegistry.EXCLUDE_FROM_TRADING_POST_ENTITY_TYPE_TAG)) {
+        if (entity.is(ModTags.EntityTypes.EXCLUDE_FROM_TRADING_POST_ENTITY_TYPE_TAG)) {
             return false;
         }
 

@@ -1,16 +1,20 @@
 classTweaker    v2  official
+accessible  field   net/minecraft/client/gui/screens/inventory/MerchantScreen   hasSelectedTrade    Z
+mutable field   net/minecraft/client/gui/screens/inventory/MerchantScreen   hasSelectedTrade    Z
+accessible  field   net/minecraft/client/gui/screens/inventory/MerchantScreen   selectedOfferIndex  I
+mutable field   net/minecraft/client/gui/screens/inventory/MerchantScreen   selectedOfferIndex  I
+accessible  field   net/minecraft/client/gui/screens/inventory/MerchantScreen   tradeArea   Lnet/minecraft/client/gui/components/ScrollableLayout;
+mutable field   net/minecraft/client/gui/screens/inventory/MerchantScreen   tradeArea   Lnet/minecraft/client/gui/components/ScrollableLayout;
+accessible  method  net/minecraft/client/gui/screens/inventory/MerchantScreen   createScrollableLayout  (Lnet/minecraft/client/gui/layouts/Layout;)Lnet/minecraft/client/gui/components/ScrollableLayout;
+extendable  method  net/minecraft/client/gui/screens/inventory/MerchantScreen   selectTrade (I)V
+extendable  method  net/minecraft/client/gui/screens/inventory/MerchantScreen   tradesChanged   ()V
 accessible  class   net/minecraft/client/gui/screens/inventory/MerchantScreen$TradeOfferButton
-accessible  field   net/minecraft/client/gui/screens/inventory/MerchantScreen   tradeOfferButtons   [Lnet/minecraft/client/gui/screens/inventory/MerchantScreen$TradeOfferButton;
-extendable  method  net/minecraft/world/inventory/MerchantMenu  playTradeSound  ()V
+accessible  method  net/minecraft/client/gui/screens/inventory/MerchantScreen$TradeOfferButton  extractAndDecorateCostA (Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;II)V
+accessible  method  net/minecraft/client/gui/screens/inventory/MerchantScreen$TradeOfferButton  extractButtonArrows (Lnet/minecraft/client/gui/GuiGraphicsExtractor;I)V
+extendable  method  net/minecraft/client/gui/screens/inventory/MerchantScreen$TradeOfferButton  extractTooltip  (Lnet/minecraft/client/gui/GuiGraphicsExtractor;)V
 accessible  method  net/minecraft/world/entity/npc/villager/Villager    updateSpecialPrices (Lnet/minecraft/world/entity/player/Player;)V
-accessible  field   net/minecraft/client/gui/components/Button  onPress Lnet/minecraft/client/gui/components/Button$OnPress;
-mutable field   net/minecraft/client/gui/components/Button  onPress Lnet/minecraft/client/gui/components/Button$OnPress;
-accessible  field   net/minecraft/world/inventory/MerchantMenu  trader  Lnet/minecraft/world/item/trading/Merchant;
-mutable field   net/minecraft/world/inventory/MerchantMenu  trader  Lnet/minecraft/world/item/trading/Merchant;
 accessible  field   net/minecraft/world/inventory/MerchantMenu  tradeContainer  Lnet/minecraft/world/inventory/MerchantContainer;
 mutable field   net/minecraft/world/inventory/MerchantMenu  tradeContainer  Lnet/minecraft/world/inventory/MerchantContainer;
-accessible	field	net/minecraft/client/gui/screens/inventory/MerchantScreen	shopItem	I
-accessible	field	net/minecraft/client/gui/screens/inventory/MerchantScreen	scrollOff	I
-accessible	method	net/minecraft/client/gui/screens/inventory/MerchantScreen	extractScroller	(Lnet/minecraft/client/gui/GuiGraphicsExtractor;IIIILnet/minecraft/world/item/trading/MerchantOffers;)V
-accessible	method	net/minecraft/client/gui/screens/inventory/MerchantScreen	extractButtonArrows	(Lnet/minecraft/client/gui/GuiGraphicsExtractor;Lnet/minecraft/world/item/trading/MerchantOffer;II)V
-accessible	method	net/minecraft/client/gui/screens/inventory/MerchantScreen	extractProgressBar	(Lnet/minecraft/client/gui/GuiGraphicsExtractor;IILnet/minecraft/world/item/trading/MerchantOffer;)V
+accessible  field   net/minecraft/world/inventory/MerchantMenu  trader  Lnet/minecraft/world/item/trading/Merchant;
+mutable field   net/minecraft/world/inventory/MerchantMenu  trader  Lnet/minecraft/world/item/trading/Merchant;
+extendable  method  net/minecraft/world/inventory/MerchantMenu  playTradeSound  ()V
