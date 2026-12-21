@@ -1,0 +1,20 @@
+{
+  "tradingpost.configuration.option.tradingpost.server.toml.close_empty_screen": "Close Empty Screen",
+  "tradingpost.configuration.option.tradingpost.server.toml.close_empty_screen.button": "Edit",
+  "tradingpost.configuration.option.tradingpost.server.toml.close_empty_screen.tooltip": "§eClose trading post interface when all traders have become unavailable.§r\n§6Default Value: true§r",
+  "tradingpost.configuration.option.tradingpost.server.toml.enforce_range": "Enforce Range",
+  "tradingpost.configuration.option.tradingpost.server.toml.enforce_range.button": "Edit",
+  "tradingpost.configuration.option.tradingpost.server.toml.enforce_range.tooltip": "§eDisable traders on the trading screen when they wander out of range.§r\n§6Default Value: false§r",
+  "tradingpost.configuration.option.tradingpost.server.toml.horizontal_range": "Horizontal Range",
+  "tradingpost.configuration.option.tradingpost.server.toml.horizontal_range.button": "Edit",
+  "tradingpost.configuration.option.tradingpost.server.toml.horizontal_range.tooltip": "§eRange on xz plane trading post should search for merchants.§r\n§6Default Value: 24§r\n§eValue Range: 1 ~ 96§r",
+  "tradingpost.configuration.option.tradingpost.server.toml.teleport_xp": "Teleport Xp",
+  "tradingpost.configuration.option.tradingpost.server.toml.teleport_xp.button": "Edit",
+  "tradingpost.configuration.option.tradingpost.server.toml.teleport_xp.tooltip": "§eTeleport xp from trading from villagers on top of the trading post.§r\n§6Default Value: true§r",
+  "tradingpost.configuration.option.tradingpost.server.toml.vertical_range": "Vertical Range",
+  "tradingpost.configuration.option.tradingpost.server.toml.vertical_range.button": "Edit",
+  "tradingpost.configuration.option.tradingpost.server.toml.vertical_range.tooltip": "§eRange on y axis trading post should search for merchants.§r\n§6Default Value: 16§r\n§eValue Range: 1 ~ 96§r",
+  "tradingpost.configuration.section.tradingpost.server.toml": "%s Server Settings",
+  "tradingpost.configuration.section.tradingpost.server.toml.title": "%s Server Configuration",
+  "tradingpost.configuration.title": "%s Configuration"
+}
